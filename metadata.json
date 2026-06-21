@@ -1,0 +1,6 @@
+{
+  "name": "DH FreeFire Tournament",
+  "description": "DH FreeFire Tournament landing page with custom intro animation, prizes details, local registration, ticket generator, and WhatsApp contact integration in Bengali & English, styled with a premium red and black gaming theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
